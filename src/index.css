@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@layer base {
+  @import url('https://fonts.googleapis.com/css2?family=VT323&family=Silkscreen:wght@400;700&family=Inter:wght@400;700&display=swap');
+
+  body {
+    @apply antialiased min-h-screen text-white bg-black;
+    font-family: 'Silkscreen', cursive;
+  }
+}
+
+@layer utilities {
+  .pixel-font {
+    font-family: 'Silkscreen', cursive;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+  }
+
+  .custom-scrollbar::-webkit-scrollbar {
+    width: 6px;
+  }
+  .custom-scrollbar::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  .custom-scrollbar::-webkit-scrollbar-thumb {
+    @apply bg-green-500/20 rounded-full;
+  }
+}
